@@ -51,6 +51,7 @@ cp_hedged <- which(log_wealth_hedged >= ville_threshold)[1]
 cp_pocket <- which(log_wealth_pocket >= ville_threshold)[1]
 cp_over <- which(log_wealth_over >= ville_threshold)[1]
 cp_all <- c(cp_kelly, cp_hedged, cp_pocket, cp_over)
+print(cp_all)
 # Add Legend
 legend("bottomleft", 
        legend=c("Kelly-Optimal (0.7)", "Hedged (0.55)", "Pocket (0.55)", "Over-betting (0.95)"), 
