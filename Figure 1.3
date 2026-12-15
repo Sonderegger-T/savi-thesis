@@ -26,9 +26,9 @@ log_wealth_hedged <- cumsum(log(mult_hedged))
 log_wealth_kelly  <- cumsum(log(mult_kelly))
 log_wealth_over   <- cumsum(log(mult_over))
 
-# Adjusting y-scale
+# Adjusting y-scale (readability)
 y_min <- min(log_wealth_pocket, log_wealth_hedged, log_wealth_kelly, log_wealth_over)
-y_max <- max(log_wealth_pocket, log_wealth_hedged, log_wealth_kelly, boundary)
+y_max <- max(log_wealth_pocket, log_wealth_hedged, log_wealth_kelly, Ville)
 
 # Plot (Kelly Optimal)
 plot(1:n_tosses, log_wealth_kelly, type="l", col="darkblue", lwd=2,
