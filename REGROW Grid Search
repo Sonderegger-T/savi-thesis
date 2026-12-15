@@ -1,20 +1,20 @@
 set.seed(2003)
 
-#discrete alternative setup (no clinically relevant effect size):
+#(I) discrete alternative setup (no clinically relevant effect size):
 #theta1 <- numeric(4)
 #theta1[1]<- 0.5
 #theta1[2] <- 0.55
 #theta1[3] <- 0.75
 #theta1[4] <- 0.95
 
-discrete alternative setup (with clinically relevant effect size):
-theta1 <- numeric(3)
-theta1[1]<- 0.55
-theta1[2] <- 0.75
-theta1[3] <- 0.95
+#(II) discrete alternative setup (with clinically relevant effect size):
+#theta1 <- numeric(3)
+#theta1[1]<- 0.55
+#theta1[2] <- 0.75
+#theta1[3] <- 0.95
 
 
-#continuous alternative setup (0.5,1):
+#(III) continuous alternative setup (0.5,1):
 #theta1<- seq(from=0.50001,to=0.99999,by=0.001)
 
 #length of alternative
