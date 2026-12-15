@@ -19,3 +19,15 @@ abline(h = 0, lty = 2)
 abline(v = 1.4, lty=1,col="red")
 abline(h=max(GRO), lty = 2,col="red")
 
+legend("bottomleft",
+       legend = c(expression(E[0.7] * group("[", log ~ E(Y), "]")),
+                  expression(e[H]^"*" == 1.4),
+                  "Max GRO",
+                  "Zero baseline"),
+       col    = c("navy", "red", "red", "black"),
+       lty    = c(1, 1, 2, 2),
+       lwd    = c(2, 1, 1, 1),
+       cex    = 0.75,   
+       bty    = "n")    
+
+
