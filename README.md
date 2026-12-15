@@ -1,5 +1,10 @@
 # SAVI Bachelor's Thesis 
 Code for the thesis: "SAVI: Safe Anytime Valid Inference" (T.Sonderegger, ETHZ, 2026)
+Requires base R only.
 
-In order to use the REGROW Grid Search algorithm one must first select and uncomment either (I),(II) or (III).
-Where (III) is provided for completeness and potential future use.
+- `figure_1_1.R` – Figures 1.1 and 1.2 (uncomment setup (I) for Figure 1.2)
+- `figure_1_3.R` – simulation for Figure 1.3; prints the threshold crossing times
+- `figure_2_1.R` – Figure 2.1
+- `figure_3_1.R`, `figure_3_2.R`, `figure_3_3.R` – Figures 3.1–3.3
+- `regrow_grid_search.R` – REGROW grid search (Algorithm 1). Uncomment one setup first:
+  (I) Example 3.24, (II) Section 3.4, (III) continuous alternative (not used in the thesis).
