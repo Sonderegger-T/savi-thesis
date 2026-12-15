@@ -4,7 +4,7 @@ n_tosses <- 80
 p0 <- 0.5           
 q <- 0.7          
 alpha_sig <- 0.05 
-Ville <- log(1 / alpha_sig) 
+ville_threshold <- log(1 / alpha_sig) 
 
 # Define Allocations
 alpha_subopt <- 0.55  
@@ -28,7 +28,7 @@ log_wealth_over   <- cumsum(log(mult_over))
 
 # Adjusting y-scale (readability)
 y_min <- min(log_wealth_pocket, log_wealth_hedged, log_wealth_kelly, log_wealth_over)
-y_max <- max(log_wealth_pocket, log_wealth_hedged, log_wealth_kelly, Ville)
+y_max <- max(log_wealth_pocket, log_wealth_hedged, log_wealth_kelly, ville_threshold)
 
 # Plot (Kelly Optimal)
 plot(1:n_tosses, log_wealth_kelly, type="l", col="darkblue", lwd=2,
@@ -46,10 +46,10 @@ abline(h=Ville, col="red", lty=2, lwd=2) #Ville Threshold
 abline(h=0, col="black", lty=2, lwd=2) 
 
 #first crossing point
-cp_kelly <- which(log_wealth_kelly >= boundary)[1]
-cp_hedged <- which(log_wealth_hedged >= boundary)[1]
-cp_pocket <- which(log_wealth_pocket >= boundary)[1]
-cp_over <- which(log_wealth_over >= boundary)[1]
+cp_kelly <- which(log_wealth_kelly >= ville_threshold)[1]
+cp_hedged <- which(log_wealth_hedged >= ville_threshold)[1]
+cp_pocket <- which(log_wealth_pocket >= ville_threshold)[1]
+cp_over <- which(log_wealth_over >= ville_threshold)[1]
 cp_all <- c(cp_kelly, cp_hedged, cp_pocket, cp_over)
 # Add Legend
 legend("bottomleft", 
