@@ -1,5 +1,5 @@
 # SAVI Bachelor's Thesis (R-Code) 
-Code for the thesis: "SAVI: Safe Anytime Valid Inference" (T.Sonderegger, ETHZ, 2026)
+Code for the thesis: "SAVI: Safe Anytime Valid Inference" (T. Sonderegger, ETHZ, 2026)
 <br>
 Requires base R only.
 
