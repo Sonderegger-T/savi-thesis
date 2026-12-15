@@ -7,5 +7,5 @@ Requires base R only.
 - `figure_1_3.R` – simulation for Figure 1.3; prints the threshold crossing times
 - `figure_2_1.R` – Figure 2.1
 - `figure_3_1.R`, `figure_3_2.R`, `figure_3_3.R` – Figures 3.1–3.3
-- `regrow_grid_search.R` – REGROW grid search (Algorithm 1). Uncomment one setup first:
+- `regrow_grid_search.R` – REGROW grid search. Uncomment one setup first:
   (I) Example 3.24, (II) Section 3.4, (III) continuous alternative (not used in the thesis).
