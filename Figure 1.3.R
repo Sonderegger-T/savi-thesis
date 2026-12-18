@@ -42,7 +42,7 @@ lines(1:n_tosses, log_wealth_over, col="darkred", lwd=1.5)
 
 
 # Add reference lines
-abline(h=Ville, col="red", lty=2, lwd=2) #Ville Threshold
+abline(h=ville_threshold, col="red", lty=2, lwd=2) #Ville Threshold
 abline(h=0, col="black", lty=2, lwd=2) 
 
 #first crossing point
